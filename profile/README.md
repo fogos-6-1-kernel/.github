@@ -21,7 +21,7 @@ Device development for the Motorola moto g34 5G and moto g45 5G — codename `fo
 
 <div align="center">
   
-# Status: yet to begin 
+# Status: Fully established 
 
 </div>
 
