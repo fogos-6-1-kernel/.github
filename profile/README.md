@@ -27,7 +27,7 @@ Device development for the Motorola moto g34 5G and moto g45 5G — codename `fo
 
 ## Overview
 
-This organization brings together the complete source code ecosystem for **Android 17** across the **Motorola moto g34 5G and moto g45 5G**.
+This organization brings together the complete source code ecosystem for **Android 16 and Android 17** across the **Motorola moto g34 5G and moto g45 5G**.
 
 Both devices share the `fogos` codename and are built on Qualcomm's **SM6375 (`holi`) platform**, allowing them to leverage a unified device tree and a shared foundation for Android development.
 
@@ -51,6 +51,7 @@ The repositories cover the essential components required for building, maintaini
 ## Branch naming
 
  - Branch **lineage-24.0** is for android 17.
+ - Branch **lineage-23.2** is for android 16.
  - Any other branches with custom rom name's holds there respective bringups as the latest android version they are giving
 
 ## Credits
